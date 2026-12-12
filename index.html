@@ -598,15 +598,3 @@ function handleSearch(keyword) {
 
     window.addEventListener("DOMContentLoaded", loadSheetData);
 </script>
-<script>
-    let currentIndex = 0;
-
-    function changeBackground() {
-        // Tự động chuyển sang tấm hình tiếp theo trong danh sách
-        currentIndex = (currentIndex + 1) % bgImages.length;
-        document.body.style.backgroundImage = `url('${bgImages[currentIndex]}')`;
-    }
-
-    // Đổi hình nền tự động sau mỗi 5 giây (5000 mili-giây)
-    setInterval(changeBackground, 5000);
-</script>
