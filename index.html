@@ -109,8 +109,15 @@
         <div id="view-home">
             <!-- Ô TÌM KIẾM BÀI HÁT -->
     <div style="margin: 20px 0; text-align: center;">
-        <input type="text" id="search-input" placeholder="🔍 Nhập tên bài hát hoặc tác giả để tìm..." oninput="handleSearch(this.value)" style="width: 100%; max-width: 500px; padding: 12px 18px; border: 2px solid #ddd; border-radius: 25px; font-size: 15px; outline: none; transition: border-color 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
-    </div>
+   <input type="text" id="search-input" placeholder="🔍 Nhập tên bài hát hoặc tác giả để tìm..."
+      oninput="handleSearch(this.value)"
+      style="width: 100%;
+      box-sizing: border-box;
+      max-width: 500px;
+      padding: 12px 18px;
+      border: 2px solid #ddd;
+      border-radius: 25px; font-size: 15px; outline: none; transition: border-color 0.3s; box-shadow: ...">
+      </div>
     
     <!-- Danh sách kết quả tìm kiếm -->
     <div id="search-results-container" class="hidden" style="margin-bottom: 20px;">
